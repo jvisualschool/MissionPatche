@@ -3,6 +3,18 @@
 우주 발사 미션 패치(엠블럼)를 한눈에 볼 수 있는 **SpaceX / NASA 감성 갤러리**입니다.  
 실시간 SpaceX API 데이터를 기반으로, 커스텀 패치와 멋진 스피어 애니메이션 배경을 더해 만든 개인 프로젝트입니다.
 
+**[🚀 실시간 데모 보기](https://jvisualschool.github.io/MissionPatche/)**
+
+---
+
+## 주요 화면 (Screenshots)
+
+| ![Main Screen 1](./screenshot/screenshot_1.png) | ![Main Screen 2](./screenshot/screenshot_2.png) |
+| :---: | :---: |
+| 메인 갤러리 화면 | 사이드바 및 필터 |
+| ![Stats Screen](./screenshot/screenshot_3.png) | ![Modal Screen](./screenshot/screenshot_4.png) |
+| 통계 섹션 | 스플래시 정보 모달 |
+
 ---
 
 ## 주요 특징
