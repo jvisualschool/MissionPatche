@@ -1,0 +1,138 @@
+[
+    {
+        "id": "starship_iet_1",
+        "name": "Starship Flight 1",
+        "date_utc": "2023-04-20T13:33:00.000Z",
+        "rocket": "5e9d0d96eda699382d09d1ee",
+        "success": false,
+        "details": "First integrated flight test. Cleared the tower but experienced loss of vehicle control during stage separation.",
+        "flight_number": 1,
+        "links": {
+            "patch": {
+                "small": "https://commons.wikimedia.org/wiki/Special:FilePath/SpaceX_Starship_Test_Flight_Mission_Patch_(52926673153).jpg",
+                "large": "https://commons.wikimedia.org/wiki/Special:FilePath/SpaceX_Starship_Test_Flight_Mission_Patch_(52926673153).jpg"
+            },
+            "webcast": "https://www.youtube.com/watch?v=-1wcilQ58hI",
+            "article": "https://www.spacex.com/launches/mission/?missionId=starship-flight-test"
+        }
+    },
+    {
+        "id": "starship_iet_2",
+        "name": "Starship Flight 2",
+        "date_utc": "2023-11-18T13:02:00.000Z",
+        "rocket": "5e9d0d96eda699382d09d1ee",
+        "success": false,
+        "details": "Second integrated flight test. Successfully achieved hot-staging but both stages were lost shortly after.",
+        "flight_number": 2,
+        "links": {
+            "patch": {
+                "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_2_patch.jpg",
+                "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_2_patch.jpg"
+            },
+            "webcast": "https://www.youtube.com/watch?v=uIq8jsWTuQQ",
+            "article": "https://www.spacex.com/launches/mission/?missionId=starship-flight-2"
+        }
+    },
+    {
+        "id": "starship_iet_3",
+        "name": "Starship Flight 3",
+        "date_utc": "2024-03-14T13:25:00.000Z",
+        "rocket": "5e9d0d96eda699382d09d1ee",
+        "success": true,
+        "details": "Third flight test. Starship reached orbital velocity and demonstrated payload door operation and propellant transfer.",
+        "flight_number": 3,
+        "links": {
+            "patch": {
+                "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_3_patch.jpg",
+                "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_3_patch.jpg"
+            },
+            "webcast": "https://www.youtube.com/watch?v=T5P84hXp8QI",
+            "article": "https://www.spacex.com/launches/mission/?missionId=starship-flight-3"
+        }
+    },
+    {
+        "id": "starship_iet_4",
+        "name": "Starship Flight 4",
+        "date_utc": "2024-06-06T12:50:00.000Z",
+        "rocket": "5e9d0d96eda699382d09d1ee",
+        "success": true,
+        "details": "Fourth flight test. First successful soft landing of both Super Heavy booster and Starship ship in the ocean.",
+        "flight_number": 4,
+        "links": {
+            "patch": {
+                "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_4_patch.jpg",
+                "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_4_patch.jpg"
+            },
+            "webcast": "https://www.youtube.com/watch?v=9t7j66_1Z3o",
+            "article": "https://www.spacex.com/launches/mission/?missionId=starship-flight-4"
+        }
+    },
+    {
+        "id": "starship_iet_5",
+        "name": "Starship Flight 5",
+        "date_utc": "2024-10-13T12:25:00.000Z",
+        "rocket": "5e9d0d96eda699382d09d1ee",
+        "success": true,
+        "details": "Fifth flight test. Historic first catch of the Super Heavy booster by the launch tower 'Mechazilla'.",
+        "flight_number": 5,
+        "links": {
+            "patch": {
+                "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_5_patch.png",
+                "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_5_patch.png"
+            },
+            "webcast": "https://www.youtube.com/watch?v=680Q7yW9f7o",
+            "article": "https://www.spacex.com/launches/mission/?missionId=starship-flight-5"
+        }
+    },
+    {
+        "id": "starship_iet_6",
+        "name": "Starship Flight 6",
+        "date_utc": "2024-11-19T22:00:00.000Z",
+        "rocket": "5e9d0d96eda699382d09d1ee",
+        "success": true,
+        "details": "Sixth flight test expanding the ship's flight envelope. Booster catch was waved off due to safety checks; booster splashed down gently.",
+        "flight_number": 6,
+        "links": {
+            "patch": {
+                "small": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_6_patch.png",
+                "large": "https://commons.wikimedia.org/wiki/Special:FilePath/Starship_flight_test_6_patch.png"
+            },
+            "webcast": "https://www.youtube.com/watch?v=0775d7c3d1w",
+            "article": "https://www.spacex.com/launches/mission/?missionId=starship-flight-6"
+        }
+    },
+    {
+        "id": "starship_iet_7",
+        "name": "Starship Flight 7",
+        "date_utc": "2025-01-30T12:00:00.000Z",
+        "rocket": "5e9d0d96eda699382d09d1ee",
+        "success": null,
+        "details": "Upcoming seventh flight test. Expected to feature advanced payload deployment tests and further reentry analysis.",
+        "flight_number": 7,
+        "links": {
+            "patch": {
+                "small": "",
+                "large": ""
+            },
+            "webcast": "",
+            "article": ""
+        }
+    },
+    {
+        "id": "starship_iet_8",
+        "name": "Starship Flight 8",
+        "date_utc": "2025-03-30T12:00:00.000Z",
+        "rocket": "5e9d0d96eda699382d09d1ee",
+        "success": null,
+        "details": "Upcoming eighth flight test. Targeting full orbital insertion and duration testing.",
+        "flight_number": 8,
+        "links": {
+            "patch": {
+                "small": "",
+                "large": ""
+            },
+            "webcast": "",
+            "article": ""
+        }
+    }
+]

@@ -1,0 +1,728 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SpaceX Logo & Mission Patches Gallery - Original Styles Preserved */
+
+/* Reset and Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #00d4ff;
+  --secondary-color: #ff6b00;
+  --accent-color: #8b5cf6;
+  --dark-bg: #000011;
+  --card-bg: #0a0a1e;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0b0;
+  --border-color: rgba(0, 212, 255, 0.2);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--dark-bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Stars Background */
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Header */
+.header {
+  position: relative;
+  padding: 50px 0 40px;
+  text-align: center;
+  background: transparent;
+  z-index: 10;
+}
+
+.main-title {
+  font-size: 4rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  color: var(--text-secondary);
+}
+
+/* 좌측 상단 앱 로고(로켓 아이콘) 버튼 */
+.app-logo-button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: none; /* 테두리 제거 */
+  background: radial-gradient(circle at top left, rgba(0, 212, 255, 0.25), rgba(10, 10, 30, 0.9));
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.2s ease;
+}
+
+.app-logo-button:hover {
+  box-shadow: 0 0 16px rgba(0, 212, 255, 0.6);
+  transform: translateY(-1px) scale(1.03);
+  border-color: var(--primary-color);
+}
+
+/* 헤더 우측 상단 기술 스택 배지 */
+.tech-stack {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  gap: 8px;
+  font-size: 0.75rem;
+}
+
+.tech-badge {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: radial-gradient(circle at top left, rgba(0, 212, 255, 0.2), rgba(10, 10, 30, 0.9));
+  color: var(--text-secondary);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+
+.tech-badge:hover {
+  border-color: var(--primary-color);
+  color: var(--text-primary);
+  box-shadow: 0 0 18px rgba(0, 212, 255, 0.4);
+}
+
+/* Splash 모달 전용 레이아웃 */
+.splash-modal {
+  max-width: 820px; /* 전체 모달 약 15% 축소 */
+}
+
+.splash-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 32px 40px 36px;
+}
+
+.splash-image img {
+  width: 95%; /* 이전보다 약 15% 축소 */
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  object-fit: cover; /* 16:9 이미지 가정 */
+}
+
+.splash-info h2 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.splash-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.splash-info li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.95rem;
+}
+
+.splash-info .label {
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+}
+
+.splash-info .value {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* 스플래시 모달 안 링크 색상 부드럽게 */
+.splash-info .value a {
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.4);
+}
+
+.splash-info .value a:hover {
+  color: var(--primary-color);
+  text-decoration-color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .splash-body {
+    padding: 24px;
+  }
+}
+
+/* Logo Section */
+.logo-section {
+  position: relative;
+  padding: 80px 0;
+  z-index: 1;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 60px;
+  color: var(--primary-color);
+}
+
+.logo-display {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.logo-container {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 60px;
+  border-radius: 20px;
+  border: 2px solid var(--border-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.logo-container:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 40px rgba(0, 212, 255, 0.3);
+  transform: translateY(-5px);
+}
+
+.spacex-logo {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  filter: invert(1);
+}
+
+.logo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.info-card {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: var(--primary-color);
+  transform: translateX(10px);
+}
+
+.info-card h3 {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.info-card p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.info-card strong {
+  color: var(--text-primary);
+}
+
+.timeline {
+  list-style: none;
+}
+
+.timeline li {
+  padding: 10px 0;
+  border-left: 3px solid var(--primary-color);
+  padding-left: 20px;
+  margin-left: 10px;
+  color: var(--text-secondary);
+}
+
+.timeline strong {
+  color: var(--primary-color);
+}
+
+/* Statistics Section */
+.stats-section {
+  position: relative;
+  padding: 60px 0; /* 상하 여백 축소로 하단 컨텐츠를 조금 더 위로 */
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(0, 212, 255, 0.1));
+  z-index: 10;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  padding: 26px; /* 한 번 더 약 20% 축소 (전체 약 36% 축소 효과) */
+  border-radius: 15px;
+  text-align: center;
+  border: 2px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-10px);
+  box-shadow: 0 10px 40px rgba(0, 212, 255, 0.3);
+}
+
+.stat-number {
+  font-size: 2rem; /* 한 번 더 약 20% 축소 */
+  font-weight: 900;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Patches Section */
+.patches-section {
+  position: relative;
+  padding: 60px 0 80px; /* 상단 여백 줄여 하단 컨텐츠를 더 위로 */
+  z-index: 1;
+}
+
+/* Filter Controls */
+.filter-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 12px 30px;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 25px;
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.filter-btn:hover {
+  border-color: var(--primary-color);
+  background: rgba(0, 212, 255, 0.1);
+}
+
+.filter-btn.active {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #000;
+}
+
+/* Search Box */
+.search-box {
+  max-width: 600px;
+  margin: 0 auto 60px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 15px 25px;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 30px;
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+}
+
+.search-box input::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Patches Grid */
+.patches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.patch-card {
+  background: var(--card-bg);
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid var(--border-color); /* 테두리 두께 50% 감소 (2px → 1px) */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.5s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.patch-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: var(--primary-color);
+  box-shadow: 0 20px 60px rgba(0, 212, 255, 0.3);
+}
+
+/* Ensure patch-image matches the prototype */
+.patch-image {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0a0a1e, #1a1a2e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.patch-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Adjust object-fit to contain for actual API images if they are patches, cover if backgrounds. 
+   Usually patches are transparent PNGs, so 'contain' with padding might be better, or 'cover' if it's a full card art.
+   Prototype used specific images. Let's stick to cover but maybe add padding if needed. */
+/* Actually, re-reading prototype css: .patch-image img { object-fit: cover; } */
+/* But since we are loading API patches which are often just the logo, maybe contain is safer to avoid cropping? 
+   Let's check prototype behaviour. Prototype used "cover". I will stick to cover for fidelity, but "contain" might be better for API images.
+   I'll stick to styles.css for now. */
+
+.patch-card:hover .patch-image img {
+  transform: scale(1.1);
+}
+
+.patch-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.patch-card:hover .patch-overlay {
+  opacity: 1;
+}
+
+.view-details-btn {
+  padding: 12px 30px;
+  background: var(--primary-color);
+  border: none;
+  border-radius: 25px;
+  color: #000;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-details-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px var(--primary-color);
+}
+
+.patch-info {
+  padding: 16px; /* 약 20% 축소 */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.patch-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  color: var(--text-primary);
+}
+
+/* 하단 설명 영역: 분류 / 날짜 한 줄 정렬 */
+.patch-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.patch-type-badge {
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  align-self: flex-start;
+}
+
+/* 카드 하단을 더 컴팩트하게 보이도록 작은 버전 */
+.patch-type-badge.compact {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+}
+
+.patch-type-badge.starship {
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+  color: white;
+}
+
+.patch-type-badge.falcon {
+  background: linear-gradient(135deg, #ff6b6b, #feca57);
+  color: white;
+}
+
+.patch-type-badge.crew {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.patch-type-badge.starlink {
+  background: linear-gradient(135deg, #00d4ff, #0099ff);
+  color: white;
+}
+
+.patch-type-badge.government {
+  background: linear-gradient(135deg, #2c3e50, #3498db);
+  color: white;
+}
+
+.patch-date-inline {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+/* Modal from prototype */
+.modal-overlay {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-content {
+  background: var(--card-bg);
+  border-radius: 20px;
+  max-width: 900px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  border: 2px solid var(--border-color);
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: color 0.3s ease;
+  z-index: 10;
+  background: none;
+  border: none;
+}
+
+.close-btn:hover {
+  color: var(--primary-color);
+}
+
+.modal-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 40px;
+}
+
+.modal-patch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0a0a1e, #1a1a2e);
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.modal-patch img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.modal-details h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--primary-color);
+}
+
+.detail-row {
+  margin-bottom: 20px;
+}
+
+.detail-label {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.detail-row p {
+  color: var(--text-primary);
+  line-height: 1.8;
+}
+
+/* Footer */
+.footer {
+  background: var(--card-bg);
+  padding: 40px 0;
+  text-align: center;
+  margin-top: 100px;
+  border-top: 2px solid var(--border-color);
+}
+
+.footer p {
+  color: var(--text-secondary);
+  margin: 10px 0;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes twinkle {
+
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .main-title {
+    font-size: 3rem;
+  }
+
+  .logo-display {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .main-title {
+    font-size: 2.5rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .patches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-body {
+    grid-template-columns: 1fr;
+  }
+}
